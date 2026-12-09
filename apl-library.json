@@ -1,20 +1,20 @@
 {
-  "name": "vonage_account",
-  "package": "vonage-account",
-  "version": "1.0.0",
-  "title": "مكتبة vonage_account — مكتبة vonage_account للغة APL للغة APL",
-  "description": "مكتبة vonage_account للغة APL. كلمات عربية للغة APL تلف حزمة vonage_account.",
-  "entry": "vonage_account_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vonage-account"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vonage_account"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vonage_account"
+ "name": "vonage_account",
+ "package": "vonage-account",
+ "version": "1.0.0",
+ "title": "مكتبة vonage_account للغة APL",
+ "description": "مكتبة vonage_account للغة APL. كلمات عربية للغة APL تلف حزمة vonage_account.",
+ "entry": "vonage_account_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vonage-account"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vonage_account"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vonage_account"
 }
